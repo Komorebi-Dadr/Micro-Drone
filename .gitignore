@@ -1,0 +1,41 @@
+# 系统与编辑器
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Office 临时文件
+~$*
+*.tmp
+
+# Altium / KiCad / 立创EDA 中间产物
+*.PrjPcbStructure
+*.SchDocPreview
+*.PcbDocPreview
+History/
+__Previews/
+*.bak
+*-backups/
+fp-info-cache
+*.kicad_prl
+*.kicad_sch-bak
+
+# 编译产物
+*.o
+*.d
+*.elf
+*.bin.tmp
+*.map
+build/
+Debug/
+Release/
+.vscode/
+.idea/
+
+# 大文件与压缩包（源文件请单独确认后再提交）
+*.zip
+*.7z
+*.rar
+*.iso
+*.mp4
+*.mov
+*.avi
